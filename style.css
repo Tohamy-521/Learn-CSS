@@ -1,0 +1,403 @@
+/* 
+<!-- Syntax -->
+
+Selector (item, class , id){
+    proparty: Value;           =====>   
+    proparty2: Value;          =====>     Declaration
+    proparty3: Value;          =====>  
+} 
+*/
+
+/* Example */
+p{
+    color: black;
+    font-size: 40px;
+}
+
+/* Background */
+p{
+    background-color: red;
+    background-color: rgb(255, 0, 0);
+    background-color: #FF0000;
+    background-image: url("");
+    background-repeat: repeat;
+    background-repeat: no-repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
+    background-attachment: fixed;
+    background-position: left top;
+    background-position: left center;
+    background-position: right center;
+    background-position: center;
+    background-position: 30px;
+    background-size: auto;
+    background-size: cover;
+    background-size: contain;
+    background-size: 30% 30%;
+}
+
+/* Padding */
+p{
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding: 10px 10px 10px 10px;
+}
+
+/* Margin */
+p{
+    margin: auto;  /* ADD negative value*/
+    margin: -30px;  /* ADD negative value*/
+}
+
+/* Border */
+p{
+    border-width: 2px;
+    border-color: red green blue yellow;
+    border-style: solid;
+    border-style: 2px solid red;
+}
+
+/* Outline */
+p{
+    outline: 2px solid red;
+}
+
+/* Block - Inline */
+/* 
+-- Block
+
+--- Take full width if no width
+--- Add line break
+--- Respect Padding, Margin, Width
+
+-- Inline
+
+--- Do not add line break
+--- Do not respect Padding, Margin, Width
+--- Respect Padding and Margin [ Just Left + Right }
+--- Allow Elements before and after it
+
+-- Inline-Block
+
+--- Allow Elements before and after it
+--- Respect Padding, Margin, Width
+*/
+
+p{
+    display: block;
+    display: inline;
+    display: inline-block;
+    display: flex;
+}
+
+
+/* Nesting */
+
+div p {
+    display: block;
+}
+
+/* Width - hight */
+p{
+    width: 400;
+    width: fit-content;
+    min-width: 400;
+    max-width: 300;
+    height: auto;
+    height: fit-content;
+    min-height: 20;
+    max-height: 100px;
+}
+
+/* Overflew */
+
+.over-flew p{
+    overflow: visible;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+/* Shadow */
+/* Syntax ===>  text-shadow: H-Shadow  V-Shadow Blur Color */
+p{
+    text-shadow: none;
+    text-shadow: 0 0 0 red;
+}
+
+/* Text - Direction - middle */
+
+p{
+    text-align: center;
+    direction: ltr;
+    direction: rtl;
+    vertical-align: top;
+    vertical-align: auto;
+    vertical-align: middle;
+}
+
+/* Text-decoration */
+
+p{
+    text-decoration: line-through;
+    text-decoration: underline;
+    text-decoration: overline;
+    text-decoration: none;
+}
+
+/* Text-transform */
+
+p{
+    text-transform: capitalize;
+    text-transform: uppercase;
+    text-transform: lowercase;
+}
+
+/* 
+-- Text Soacubg
+--- letter Spacing
+--- Indentation
+--- Line Height 
+--- Word Spacing + Qrapin + White Space
+*/
+
+p{
+    letter-spacing: 2px;
+    text-indent: 100px; /* Example: Use in write the code */
+    line-height: 1.6px;
+    word-spacing: 10px;
+    white-space: nowrap;
+    word-break: normal;
+    word-break: break-word;
+}
+
+p{
+    text-overflow: ellipsis; /* Cut the statement */
+    overflow: visible;
+}
+
+/* Inheritance */
+
+p{
+    color: inherit;
+    padding: inherit;
+}
+
+/* Fonts */
+
+p{
+    /* Not preferred */
+    font-family: 'Times New Roman', Times, serif;  
+    font-family: Arial, Helvetica, sans-serif;
+    /* Preferred To Use The link Font From Google */
+}
+
+/* 
+CSs Units
+-- px 
+-- em
+-- rem
+-- percentage
+-- vw ===> ViewPort Width
+
+Read
+-- vmin
+-- vh
+
+--- Default Font Size Web Page Is 16px
+*/
+
+p{
+    font-size: large;
+    font-size: smaller; /* Not preferred */
+
+
+}
+
+/* 
+-- Font Style
+-- Font Variant
+-- Font Weight
+*/
+
+p{
+    font-style: italic;
+    font-variant: small-caps;
+    font-weight: 100px;
+    font-weight: bold;
+    font-weight: normal;
+}
+
+/* Mouse Cursor */
+a{
+    cursor: pointer;
+    cursor: zoom-in;
+    cursor: grab;
+}
+
+/* 
+-- Float
+-- Clear
+*/
+
+p{
+    float: left; /* == inline*/
+    clear: both;
+    clear: left;
+    clear: right;
+    /* Example: Use These In a Nav or Header */
+}
+
+/* 
+--- Calc() 
+
+-- Content Width Is: 100%
+-- 5 Spaces 1% * 5 => 5% From Content Width
+-- 94% Available Space
+-- 5 Elements The Width Is: calc(94% / 5)
+
+*/
+
+
+
+/* Opacity */
+p{
+    opacity: 1;
+    opacity: 0.5;
+}
+
+/* Position */
+
+p{
+    position: static;
+    position: relative;
+    position: absolute;
+    position: fixed;
+    position: sticky;
+    top: 0;
+}
+
+
+/* z-index */
+
+p{
+    z-index: auto;
+}
+
+/* List Style */
+
+P{
+    list-style-position: inside;
+    list-style-image: url("https://");
+    list-style: armenian inside url();
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Table Styling */
+
+table{
+    width: 100%;
+    border: 2px solid black;
+    border-spacing: 20px;
+}
+
+table td{
+    padding: 10px;
+}
+
+table thead td{
+    background-color: red;
+    color: white;
+}
+
+/* pseudo Classes */
+
+a:hover{
+    color: red;
+}
+
+.ch:checked + label{
+    color: red;
+}
+
+a:visited{
+    color: green;
+}
+
+div:empty{
+    border: 3px solid red;
+}
+
+.in:focus{
+    border-color: yellow;
+}
+
+/* Pseudo Elements */
+
+.two::first-letter{
+    display: inline-block;
+    color: red;
+}
+.three::first-line{
+    display: inline-block;
+    color: red;
+}
+
+::selection{
+    color: blue;
+}
+
+p::after{
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 100%;
+    right: -10px;
+    top: 0;
+    background-color: aqua;
+}
+p::before{
+    content: "";
+    width: 0;
+    height: 0;
+    background-color: white;
+    position: absolute;
+    left: -20px;
+    top: 50%;
+    margin-top: -10px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: transparent green transparent transparent;
+}
+
+/* Transition */
+
+p{
+    transition-duration: 1s;
+    transition-delay: 2s;
+    transition-property: all;
+    transition-property: margin-left;
+    transition-property: margin-left,margin-right;
+    transition-timing-function: ease;
+    transition: width 2s, heigt 1s;
+    transition: all 0.5s 2s linear;
+
+}
+
+/* Variables */
+
+:root{
+    --mainColor: blue;
+    --padding:10px;
+}
+
+p{
+    color: var(--mainColor);
+    padding: var(--padding);
+}
